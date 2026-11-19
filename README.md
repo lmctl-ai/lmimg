@@ -8,6 +8,8 @@ Image editing, compositing and procedural graphics from scripts: a static ImageM
 [![Latest release](https://img.shields.io/github/v/release/lmctl-ai/lmimg?label=release)](https://github.com/lmctl-ai/lmimg/releases)
 [![Examples: MIT](https://img.shields.io/badge/examples-MIT-blue.svg)](LICENSE-examples)
 
+**Documentation:** [lmctl.com/tools/lmimg](https://www.lmctl.com/tools/lmimg/) · [skill](https://www.lmctl.com/tools/lmimg/skill.html) · [guide](https://www.lmctl.com/tools/lmimg/guide.html) · [reference](https://www.lmctl.com/tools/lmimg/reference.html)
+
 ### Photo retouching and looks
 
 | | |
