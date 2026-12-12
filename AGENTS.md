@@ -30,4 +30,4 @@ lmctl autorun examples/animation_wave.lms
 - Keep README captions, example file names and `docs/images/` in sync.
 - Examples assert their own claims; do not weaken assertions to make them pass.
 - No secrets in the repository; do not change CI unless the task is about it.
-- This repository is small and has no `durable-memory/`; README.md and this file are the notes.
+- Start with [durable-memory/index.md](durable-memory/index.md), then read the chapters relevant to the task.
