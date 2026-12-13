@@ -18,13 +18,25 @@ jobs:
           node-version: 24
 
       - name: Install the compiler that accepts _lmcode_
-        run: npm install --global @lmctl-ai/lmctl@0.2.420
+        run: npm install --global @lmctl-ai/lmctl@0.2.521
 
       - name: Install released hosts referenced by public examples
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: bash scripts/install-hosts.sh
+
+      - name: Discover host schemas for lmscript --check
+        shell: bash
+        run: |
+          set -euo pipefail
+          warm="$RUNNER_TEMP/load-schemas.lms"
+          : > "$warm"
+          for cli in $(grep -rhoE 'cli="[A-Za-z0-9_-]+"' examples | cut -d'"' -f2 | sort -u); do
+            if command -v "$cli" >/dev/null; then echo "load_schema(cli=\"$cli\");" >> "$warm"; fi
+          done
+          cat "$warm"
+          lmscript "$warm"
 
       - name: Check README links, images, and autorun targets
         shell: bash
