@@ -1,6 +1,18 @@
 name: Public docs and examples
 
 on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - README.md
+      - LICENSE
+      - LICENSE-examples
+      - THIRD_PARTY_NOTICES*
+      - docs/**
+      - examples/**
+      - scripts/install-hosts.sh
+      - .github/workflows/public-ci.yml
   workflow_dispatch:
 
 permissions:
